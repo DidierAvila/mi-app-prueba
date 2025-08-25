@@ -1,0 +1,16 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: 'class', // Habilitar modo oscuro basado en clases
+  theme: {
+    extend: {
+      colors: {
+        // Podemos personalizar los colores del tema aquí si es necesario
+      },
+    },
+  },
+  plugins: [],
+}

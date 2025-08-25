@@ -1,0 +1,27 @@
+/* Ajustes globales */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Transiciones suaves para cambios de tema */
+* {
+  transition-property: background-color, border-color, color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms;
+}
+
+/* Estilo para tareas completadas */
+.task-completed {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+/* Estilos para dispositivos móviles */
+@media (max-width: 640px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
